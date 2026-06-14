@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iCloud — Drivers Hub</title>
+    <link rel="stylesheet" href="css/icloud.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="index.html"
+          ><img src="img/brand-logo.png" alt="Drivers Hub"
+        /></a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html#home">Home</a><a href="index.html#about">About</a
+        ><a href="index.html#drivers">Drivers</a
+        ><a href="index.html#languages">Languages</a>
+      </div>
+      <div class="nav-actions" id="navActions">
+        <a href="login-form.html" class="nav-login">Login</a
+        ><a href="login-form.html" class="nav-signup">Sign Up</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <div class="hero-badge"><span class="dot"></span>Apple Cloud Service</div>
+      <div class="hero-icon-wrap">
+        <img src="img/icloud.png" alt="iCloud Logo" class="hero-logo" />
+      </div>
+      <h1>iCloud</h1>
+      <p class="hero-tagline">Store. Sync. Seamlessly.</p>
+      <div class="hero-cta">
+        <a href="#overview" class="cta-primary">Explore Features →</a
+        ><a href="index.html#drivers" class="cta-secondary">← All Drivers</a>
+      </div>
+    </section>
+    <main id="overview">
+      <div style="text-align: center">
+        <span class="section-eyebrow">About iCloud</span>
+        <h2 class="section-title">Apple's Ecosystem<br />Backbone</h2>
+        <p class="section-desc">
+          Apple's cloud storage and computing service — seamlessly syncing
+          everything across all your devices since 2011.
+        </p>
+      </div>
+      <div class="info-card">
+        <p>
+          iCloud is Apple's cloud storage and computing service launched in
+          2011. It allows users to store data such as documents, photos, music,
+          and app data on remote servers, and seamlessly sync them across all
+          Apple devices including iPhone, iPad, Mac, and even Windows PCs.
+        </p>
+      </div>
+      <div class="info-card">
+        <p>
+          Built deeply into the Apple ecosystem, iCloud works quietly in the
+          background — keeping everything up to date without any manual effort.
+          With iCloud Drive, iCloud Photos, and iCloud Keychain, it has become
+          an essential part of everyday Apple device usage for hundreds of
+          millions of users worldwide.
+        </p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-number">1B+</div>
+          <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">5GB</div>
+          <div class="stat-label">Free Storage</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">2011</div>
+          <div class="stat-label">Launched</div>
+        </div>
+      </div>
+      <div class="featured-card">
+        <div class="featured-badge">⭐ Core Feature</div>
+        <h3>iCloud Drive</h3>
+        <p>
+          Store any file and access it from any Apple device or via iCloud.com
+          on the web. Your documents are always exactly where you need them — no
+          manual uploads required.
+        </p>
+      </div>
+      <div style="text-align: center">
+        <span class="section-eyebrow">What's Included</span>
+        <h2 class="section-title">Key Features</h2>
+        <p class="section-desc">
+          Everything you need to keep your Apple life in sync, secured, and
+          backed up.
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-emoji">🖼️</span>
+          <h3>iCloud Photos</h3>
+          <p>
+            Automatically upload and sync your entire photo and video library
+            across all devices — always available wherever you are.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">🔑</span>
+          <h3>iCloud Keychain</h3>
+          <p>
+            Securely store and autofill passwords, credit cards, and passkeys
+            across every device. No memorization needed.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">📧</span>
+          <h3>iCloud Mail</h3>
+          <p>
+            A clean, integrated email service with tight Apple ecosystem support
+            and a familiar distraction-free interface.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">🔒</span>
+          <h3>End-to-End Encryption</h3>
+          <p>
+            Advanced Data Protection ensures your most sensitive data stays
+            private — even Apple can't access it.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">📱</span>
+          <h3>Device Backup</h3>
+          <p>
+            Automatically back up your iPhone and iPad daily when connected to
+            Wi-Fi and power. Peace of mind, built in.
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">🌐</span>
+          <h3>iCloud.com Access</h3>
+          <p>
+            Access your files, photos, mail, and more from any browser on any
+            platform — even Windows and Android.
+          </p>
+        </div>
+      </div>
+      <div class="back-section">
+        <a href="index.html" class="back-btn">← Back to Home</a>
+      </div>
+    </main>
+  </body>
+  <script>
+    (function () {
+      var loggedIn = sessionStorage.getItem("dh_logged_in");
+      var username = sessionStorage.getItem("dh_username") || "User";
+      var navActions = document.getElementById("navActions");
+      if (loggedIn && navActions) {
+        navActions.innerHTML =
+          '<div class="nav-user">' +
+          '<span class="nav-username">👤 ' +
+          username +
+          "</span>" +
+          '<button class="nav-logout" onclick="logout()">Logout</button>' +
+          "</div>";
+      }
+    })();
+    function logout() {
+      sessionStorage.removeItem("dh_logged_in");
+      sessionStorage.removeItem("dh_username");
+      location.reload();
+    }
+  </script>
+</html>

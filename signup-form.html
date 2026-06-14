@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign Up - Drivers Hub</title>
+    <link rel="stylesheet" href="css/signup.css" />
+  </head>
+  <body>
+    <div class="card" id="card">
+      <div class="logo">⚡</div>
+      <h2>Create Account</h2>
+
+      <form
+        action="register.php"
+        method="POST"
+        onsubmit="return validate(event);"
+      >
+        <div class="field">
+          <label>Username</label>
+          <input
+            type="text"
+            id="u"
+            name="username"
+            placeholder="username"
+            autocomplete="username"
+            required
+          />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input
+            type="email"
+            id="e"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input
+            type="password"
+            id="p"
+            name="password"
+            placeholder="Min. 8 characters"
+            autocomplete="new-password"
+            required
+            oninput="checkStrength(this.value)"
+          />
+          <div class="strength-wrap" id="strengthWrap">
+            <div class="strength-bar">
+              <div class="strength-fill" id="strengthFill"></div>
+            </div>
+            <div class="strength-label" id="strengthLabel"></div>
+          </div>
+        </div>
+
+        <button type="submit" id="btn">
+          <span id="lbl">Create Account →</span>
+          <div class="spinner" id="spn"></div>
+        </button>
+      </form>
+
+      <div class="msg err" id="er"></div>
+
+      <div class="divider">
+        <span></span>
+        <p>or</p>
+        <span></span>
+      </div>
+      <div class="login-link">
+        Already have an account? <a href="login.html">Log in</a>
+      </div>
+    </div>
+  </body>
+</html>

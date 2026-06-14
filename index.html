@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Drivers Hub</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="#"><img src="img/brand-logo.png" alt="Drivers Hub" /></a>
+      </div>
+      <div class="nav-links">
+        <a href="#drivers">Drivers</a><a href="#languages">Languages</a
+        ><a href="#how">How It Works</a><a href="#about">About</a>
+      </div>
+      <div class="nav-actions" id="navActions">
+        <a href="login.html" class="nav-login">Login</a
+        ><a href="signup-form.html" class="nav-signup">Sign Up</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>Now live — free for all learners
+        </div>
+        <h1>Your Gateway to<br />Programming Mastery</h1>
+        <p>
+          Drivers Hub brings you curated guides, live examples, and interactive
+          content for the world's most powerful programming languages — all in
+          one place.
+        </p>
+        <div class="hero-cta">
+          <a href="#languages" class="cta-primary">Explore Languages →</a>
+          <a href="#drivers" class="cta-secondary">Browse Drivers</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Cloud Drivers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">7+</div>
+        <div class="stat-label">Languages</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Open Access</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">Free</div>
+        <div class="stat-label">Always</div>
+      </div>
+    </div>
+
+    <section id="drivers">
+      <span class="section-eyebrow">Featured</span>
+      <h2>Drivers</h2>
+      <p class="section-desc" style="margin-bottom: 0">
+        Cloud storage drivers — click a card to explore setup guides and
+        compatibility info.
+      </p>
+      <div class="carousel-container">
+        <div class="carousel" id="carousel">
+          <div class="card" data-href="icloud.html">
+            <div class="driver-img-wrap">
+              <img
+                src="img/icloud.png"
+                class="driver-img"
+                alt="iCloud"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'block';
+                "
+              /><span class="driver-emoji" style="display: none">☁️</span>
+            </div>
+            <div class="driver-info">
+              <span class="driver-label">iCloud</span
+              ><span class="driver-desc"
+                >Apple's cloud storage for iOS & macOS</span
+              >
+            </div>
+          </div>
+          <div class="card" data-href="googledrive.html">
+            <div class="driver-img-wrap">
+              <img
+                src="img/googledrive.png"
+                class="driver-img"
+                alt="Google Drive"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'block';
+                "
+              /><span class="driver-emoji" style="display: none">🟢</span>
+            </div>
+            <div class="driver-info">
+              <span class="driver-label">Google Drive</span
+              ><span class="driver-desc">15 GB free storage by Google</span>
+            </div>
+          </div>
+          <div class="card" data-href="dropbox.html">
+            <div class="driver-img-wrap">
+              <img
+                src="img/dropbox.png"
+                class="driver-img"
+                alt="Dropbox"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'block';
+                "
+              /><span class="driver-emoji" style="display: none">📦</span>
+            </div>
+            <div class="driver-info">
+              <span class="driver-label">Dropbox</span
+              ><span class="driver-desc"
+                >Simple, reliable file sync & sharing</span
+              >
+            </div>
+          </div>
+          <div class="card" data-href="mega.html">
+            <div class="driver-img-wrap">
+              <img
+                src="img/mega.png"
+                class="driver-img"
+                alt="MEGA"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'block';
+                "
+              /><span class="driver-emoji" style="display: none">🔴</span>
+            </div>
+            <div class="driver-info">
+              <span class="driver-label">MEGA</span
+              ><span class="driver-desc"
+                >End-to-end encrypted cloud storage</span
+              >
+            </div>
+          </div>
+          <div class="card" data-href="terabox.html">
+            <div class="driver-img-wrap">
+              <img
+                src="img/terabox.png"
+                class="driver-img"
+                alt="TeraBox"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'block';
+                "
+              /><span class="driver-emoji" style="display: none">📫</span>
+            </div>
+            <div class="driver-info">
+              <span class="driver-label">TeraBox</span
+              ><span class="driver-desc"
+                >1 TB free cloud storage for everyone</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="controls">
+          <button onclick="moveLeft()" aria-label="Previous">❮</button>
+          <div class="carousel-dots" id="dots"></div>
+          <button onclick="moveRight()" aria-label="Next">❯</button>
+        </div>
+        <p class="carousel-hint">Use ← → arrow keys or click to navigate</p>
+      </div>
+    </section>
+
+    <section id="languages">
+      <span class="section-eyebrow">Learning Paths</span>
+      <h2>Languages</h2>
+      <p class="section-desc">
+        Hover over any language card to see details. Click to dive into
+        tutorials, examples, and exercises.
+      </p>
+      <div class="scroll-fade-wrap">
+        <div class="scroll-wrapper">
+          <a href="python.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #3b82f6, #06b6d4)"
+              ></div>
+              <div class="card-text">🐍 Python</div>
+              <img src="img/python.png" alt="Python" />
+              <div class="card-info">
+                <p>
+                  A versatile, beginner-friendly language used in web dev, data
+                  science, AI, and automation.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Beginner Friendly</span
+                  ><span class="tag">AI &amp; Data</span
+                  ><span class="tag">Automation</span>
+                </div>
+                <span class="explore-btn">Explore Python →</span>
+              </div>
+            </div></a
+          >
+          <a href="javascript.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #f59e0b, #fcd34d)"
+              ></div>
+              <div class="card-text">⚡ JavaScript</div>
+              <img src="img/javascript.png" alt="JavaScript" />
+              <div class="card-info">
+                <p>
+                  The language of the web. Build dynamic, interactive websites
+                  and full-stack applications.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Web Dev</span
+                  ><span class="tag">Frontend</span
+                  ><span class="tag">Full-Stack</span>
+                </div>
+                <span class="explore-btn">Explore JavaScript →</span>
+              </div>
+            </div></a
+          >
+          <a href="cpp.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #6366f1, #8b5cf6)"
+              ></div>
+              <div class="card-text">⚙️ C++</div>
+              <img src="img/c++.png" alt="C++" />
+              <div class="card-info">
+                <p>
+                  High-performance language for system programming, game
+                  development, and embedded systems.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Systems</span
+                  ><span class="tag">Game Dev</span
+                  ><span class="tag">Performance</span>
+                </div>
+                <span class="explore-btn">Explore C++ →</span>
+              </div>
+            </div></a
+          >
+          <a href="java.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #ef4444, #f97316)"
+              ></div>
+              <div class="card-text">☕ Java</div>
+              <img src="img/java.png" alt="Java" />
+              <div class="card-info">
+                <p>
+                  Write once, run anywhere. A robust, object-oriented language
+                  for enterprise and Android apps.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Enterprise</span
+                  ><span class="tag">Android</span><br />
+                  <span class="tag">OOP</span><br />
+                </div>
+                <span class="explore-btn">Explore Java →</span>
+              </div>
+            </div></a
+          >
+          <a href="php.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #8b5cf6, #a78bfa)"
+              ></div>
+              <div class="card-text">🐘 PHP</div>
+              <img src="img/php.png" alt="PHP" />
+              <div class="card-info">
+                <p>
+                  A powerful server-side scripting language powering over 75% of
+                  websites, including WordPress.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Server-Side</span
+                  ><span class="tag">Web Backend</span
+                  ><span class="tag">CMS</span>
+                </div>
+                <span class="explore-btn">Explore PHP →</span>
+              </div>
+            </div></a
+          >
+          <a href="csharp.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #10b981, #34d399)"
+              ></div>
+              <div class="card-text">🎮 C#</div>
+              <img
+                src="img/csharp.png"
+                alt="C#"
+                onerror="this.style.padding = '40px'"
+              />
+              <div class="card-info">
+                <p>
+                  Microsoft's powerful language for Unity game development,
+                  Windows apps, and enterprise software.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Unity</span><span class="tag">Game Dev</span
+                  ><span class="tag">Microsoft</span>
+                </div>
+                <span class="explore-btn">Explore C# →</span>
+              </div>
+            </div></a
+          >
+          <a href="typescript.html" class="lang-card-link"
+            ><div class="lang-card">
+              <div
+                class="card-accent-bar"
+                style="background: linear-gradient(90deg, #3b82f6, #60a5fa)"
+              ></div>
+              <div class="card-text">🔷 TypeScript</div>
+              <img
+                src="img/typescript.png"
+                alt="TypeScript"
+                onerror="this.style.padding = '40px'"
+              />
+              <div class="card-info">
+                <p>
+                  JavaScript with types. Catch bugs early and build scalable,
+                  maintainable web applications.
+                </p>
+                <div class="card-tags">
+                  <span class="tag">Typed JS</span
+                  ><span class="tag">Scalable</span
+                  ><span class="tag">Web Dev</span>
+                </div>
+                <span class="explore-btn">Explore TypeScript →</span>
+              </div>
+            </div></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <span class="section-eyebrow">Getting Started</span>
+      <h2>How It Works</h2>
+      <p class="section-desc">
+        Three simple steps to go from curious to confident.
+      </p>
+      <div class="how-grid">
+        <div class="how-card">
+          <span class="step-icon">🔍</span>
+          <div class="step-num">01</div>
+          <h3>Pick a Language</h3>
+          <p>
+            Browse our language cards and choose the one that matches your goals
+            — whether you want to build websites, games, apps, or AI models.
+          </p>
+        </div>
+        <div class="how-card" style="transition-delay: 0.1s">
+          <span class="step-icon">📖</span>
+          <div class="step-num">02</div>
+          <h3>Learn the Basics</h3>
+          <p>
+            Follow structured tutorials with real-world examples. Each guide is
+            written to be clear, concise, and beginner-accessible.
+          </p>
+        </div>
+        <div class="how-card" style="transition-delay: 0.2s">
+          <span class="step-icon">⚡</span>
+          <div class="step-num">03</div>
+          <h3>Build Something</h3>
+          <p>
+            Put your skills to the test with guided projects. Move from theory
+            to practice and build a portfolio you're proud of.
+          </p>
+        </div>
+        <div class="how-card" style="transition-delay: 0.3s">
+          <span class="step-icon">🤝</span>
+          <div class="step-num">04</div>
+          <h3>Join the Community</h3>
+          <p>
+            Connect with learners worldwide. Share your progress, ask questions,
+            and grow together in our supportive community.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <span class="section-eyebrow">Community</span>
+      <h2>What Learners Say</h2>
+      <p class="section-desc">
+        Real feedback from our growing community of developers.
+      </p>
+      <div class="testimonials">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            Drivers Hub made learning Python actually enjoyable. The guides are
+            clean, the examples are practical, and the pace is perfect for
+            beginners.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div>
+              <div class="testi-name">Alex Rivera</div>
+              <div class="testi-role">CS Student</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" style="transition-delay: 0.1s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            I finally understood C++ thanks to Drivers Hub. The step-by-step
+            breakdowns are unlike anything I found on other platforms.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">M</div>
+            <div>
+              <div class="testi-name">Maya Chen</div>
+              <div class="testi-role">Game Dev Enthusiast</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card" style="transition-delay: 0.2s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            The JavaScript content here helped me land my first freelance
+            project. The real-world focus makes a huge difference.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">J</div>
+            <div>
+              <div class="testi-name">Jordan Kim</div>
+              <div class="testi-role">Freelance Developer</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <span class="section-eyebrow">Our Mission</span>
+      <h2>About</h2>
+      <p class="section-desc">
+        We built Drivers Hub because great programming education should be free,
+        accessible, and actually fun.
+      </p>
+      <div class="about-grid">
+        <div class="about-card featured">
+          <div class="about-icon">🚀</div>
+          <h3>What We Do</h3>
+          <p>
+            Drivers Hub is a free learning platform delivering high-quality
+            guides, interactive examples, and community support for developers
+            at every level. Whether you're writing your first "Hello World" or
+            building production apps, we're here with you every step of the way.
+          </p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">🎯</div>
+          <h3>Our Goal</h3>
+          <p>
+            Make coding accessible, engaging, and genuinely fun for everyone —
+            from total beginners to experienced developers looking to learn
+            something new.
+          </p>
+        </div>
+        <div class="about-card" style="transition-delay: 0.1s">
+          <div class="about-icon">🌏</div>
+          <h3>Our Community</h3>
+          <p>
+            We're building a global network of learners and creators who support
+            each other. No gatekeeping, no paywalls — just people passionate
+            about technology.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-cta">
+      <h2>Ready to Start Learning?</h2>
+      <p>
+        Join thousands of learners already building with Drivers Hub. It's
+        completely free.
+      </p>
+      <div class="footer-buttons">
+        <a href="login.html" class="btn">📚 Library</a>
+        <a href="#" class="btn">💬 Need Help?</a>
+        <a href="feedback-form.html" class="btn">✉️ Feedback</a>
+        <a
+          href="login.html"
+          class="cta-primary"
+          style="
+            padding: 13px 28px;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-decoration: none;
+          "
+          >Get Started Free →</a
+        >
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Drivers Hub. All rights reserved.</p>
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a>
+      </div>
+    </footer>
+
+    <a href="#" class="back-to-top" id="backToTop">▲ TOP</a>
+
+    <script>
+      const carouselEl = document.getElementById("carousel"),
+        driverCards = Array.from(carouselEl.querySelectorAll(".card")),
+        dotsContainer = document.getElementById("dots");
+      let current = 0;
+      driverCards.forEach((_, i) => {
+        const d = document.createElement("div");
+        d.className = "dot-ind" + (i === 0 ? " active" : "");
+        d.onclick = () => goTo(i);
+        dotsContainer.appendChild(d);
+      });
+      function updateCarousel() {
+        const t = driverCards.length;
+        driverCards.forEach((c) => (c.className = "card hidden"));
+        [-2, -1, 0, 1, 2].forEach((o, i) => {
+          driverCards[(current + o + t) % t].className =
+            "card " + ["far-left", "left", "center", "right", "far-right"][i];
+        });
+        dotsContainer
+          .querySelectorAll(".dot-ind")
+          .forEach((d, i) => d.classList.toggle("active", i === current));
+      }
+      function goTo(i) {
+        current = i;
+        updateCarousel();
+      }
+      function moveLeft() {
+        current = (current - 1 + driverCards.length) % driverCards.length;
+        updateCarousel();
+      }
+      function moveRight() {
+        current = (current + 1) % driverCards.length;
+        updateCarousel();
+      }
+      carouselEl.addEventListener("click", (e) => {
+        const c = e.target.closest(".card");
+        if (!c) return;
+        if (c.classList.contains("center")) {
+          const h = c.dataset.href;
+          if (h && h !== "#") location.href = h;
+        } else if (
+          c.classList.contains("left") ||
+          c.classList.contains("far-left")
+        )
+          moveLeft();
+        else if (
+          c.classList.contains("right") ||
+          c.classList.contains("far-right")
+        )
+          moveRight();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") moveLeft();
+        if (e.key === "ArrowRight") moveRight();
+      });
+      let tX = 0;
+      carouselEl.addEventListener(
+        "touchstart",
+        (e) => {
+          tX = e.touches[0].clientX;
+        },
+        { passive: true },
+      );
+      carouselEl.addEventListener(
+        "touchend",
+        (e) => {
+          const dx = e.changedTouches[0].clientX - tX;
+          if (Math.abs(dx) > 40) dx < 0 ? moveRight() : moveLeft();
+        },
+        { passive: true },
+      );
+      updateCarousel();
+
+      const btt = document.getElementById("backToTop");
+      window.addEventListener(
+        "scroll",
+        () => btt.classList.toggle("visible", scrollY > 400),
+        { passive: true },
+      );
+
+      const secs = document.querySelectorAll("section[id]"),
+        navAs = document.querySelectorAll(".nav-links a");
+      window.addEventListener(
+        "scroll",
+        () => {
+          let cur = "";
+          secs.forEach((s) => {
+            if (scrollY >= s.offsetTop - 120) cur = s.id;
+          });
+          navAs.forEach((a) =>
+            a.classList.toggle("active", a.getAttribute("href") === "#" + cur),
+          );
+        },
+        { passive: true },
+      );
+
+      // Auth state
+      (function () {
+        var loggedIn = sessionStorage.getItem("dh_logged_in");
+        var username = sessionStorage.getItem("dh_username") || "User";
+        var navActions = document.getElementById("navActions");
+        if (loggedIn && navActions) {
+          navActions.innerHTML =
+            '<div class="nav-user">' +
+            '<span class="nav-username">👤 ' +
+            username +
+            "</span>" +
+            '<button class="nav-logout" onclick="logout()">Logout</button>' +
+            "</div>";
+        }
+      })();
+      function logout() {
+        sessionStorage.removeItem("dh_logged_in");
+        sessionStorage.removeItem("dh_username");
+        location.reload();
+      }
+    </script>
+  </body>
+</html>

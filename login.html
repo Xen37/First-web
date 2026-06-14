@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login - Drivers Hub</title>
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+  <body>
+    <div class="card" id="card">
+      <div class="logo">⚡</div>
+      <h2>LOGIN</h2>
+      <p class="sub">Sign in to Drivers Hub</p>
+      <form action="login.php" method="POST" onsubmit="return validate(event);">
+        <div class="field">
+          <label>Email</label>
+          <input
+            type="email"
+            id="e"
+            name="email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+          />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input
+            type="password"
+            id="p"
+            name="password"
+            placeholder="Enter password"
+            autocomplete="current-password"
+            required
+          />
+        </div>
+        <button type="submit" id="btn">
+          <span id="lbl">Login →</span>
+          <div class="spinner" id="spn"></div>
+        </button>
+      </form>
+      <div class="err" id="er"></div>
+      <div class="divider">
+        <span></span>
+        <p>or</p>
+        <span></span>
+      </div>
+      <div class="signup-link">
+        Don't have an account? <a href="signup-form.html">Sign up</a>
+      </div>
+    </div>
+    <script>
+      // Show error from login.php redirect
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var err = params.get("error");
+        if (err) {
+          var messages = {
+            notfound: "Email not found.",
+            wrongpass: "Incorrect password.",
+          };
+          var er = document.getElementById("er");
+          er.textContent = "✕ " + (messages[err] || "Something went wrong.");
+          er.style.display = "block";
+        }
+      })();
+
+      function validate(e) {
+        var em = document.getElementById("e").value.trim();
+        var p = document.getElementById("p").value;
+        var er = document.getElementById("er");
+        er.style.display = "none";
+        if (!em || !p) {
+          e.preventDefault();
+          er.textContent = "✕ Please fill in all fields.";
+          er.style.display = "block";
+          shake();
+          return false;
+        }
+        document.getElementById("btn").disabled = true;
+        document.getElementById("lbl").style.display = "none";
+        document.getElementById("spn").style.display = "block";
+        return true;
+      }
+      function shake() {
+        var c = document.getElementById("card");
+        c.classList.add("shake");
+        setTimeout(function () {
+          c.classList.remove("shake");
+        }, 350);
+      }
+    </script>
+  </body>
+</html>
